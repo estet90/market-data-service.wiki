@@ -1,7 +1,7 @@
 ## market-data-service
 
 ### Описание
-краткое описание, для чего нужен сервис
+краткое описание, для чего нужен сервис [гуглдок](https://docs.google.com/document/d/1XesSFoG4unJJQB83DXAP1NNdvTQ_Df0ZoWeZxEfSpWU/edit#heading=h.6y0azxlm87il)
 
 ### Параметры подключения к сервису
 базовый адрес на тесте/проде, путь к сваггеру
