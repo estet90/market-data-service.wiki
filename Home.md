@@ -1,7 +1,6 @@
 ## market-data-service
 
 ### Описание
-[гуглдок](https://docs.google.com/document/d/1XesSFoG4unJJQB83DXAP1NNdvTQ_Df0ZoWeZxEfSpWU/edit#heading=h.6y0azxlm87il)  
 Сервис необходим для получения информации от бирж о текущих ценах в режиме реального времени, агрегированных ценах за промежуток времени, исторических данных  
 
 ### Параметры подключения к сервису
